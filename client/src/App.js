@@ -88,7 +88,7 @@ function App() {
                 padding: 10,
               }}
             >
-              {/* ✅ REGION FIX */}
+              {/* REGION FIX */}
               <h3>{node.region} Node</h3>
 
               {/* ACCEPTED */}
