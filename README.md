@@ -69,6 +69,7 @@ Client → Regional Servers → Central Server → Client
 ---
 
 ## Project Structure
+```
 root/
 │
 ├── server/
@@ -83,7 +84,7 @@ root/
 │
 ├── README.md
 ├── .gitignore
-
+```
 
 ---
 
