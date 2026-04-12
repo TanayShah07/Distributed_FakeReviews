@@ -102,7 +102,10 @@ npm install
 cd ../client
 npm install
 
-### Running the Project
+```
+
+### 2. Running the Project
+```
 
 ### Step 1: Start all servers (in separate terminals)
 node centralServer.js
@@ -114,7 +117,9 @@ node americaServer.js
 cd client
 npm start
 
-### Future Enhancements
+```
+
+### 3. Future Enhancements
     - Replace rule-based classification with machine learning (Naive Bayes)
     - Use WebSockets for real-time communication
     - Add data visualization dashboard
